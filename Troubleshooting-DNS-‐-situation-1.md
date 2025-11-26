@@ -143,7 +143,7 @@ Pour confirmer que le problème vient bien du resolver et non du DNS en généra
 dig @192.168.0.3 www.woodytoys.lab
 ```
 
-**Résultat** : Le serveur SOA répond correctement avec `status: NOERROR` et fournit l'adresse IP 192.168.0.4 pour www.woodytoys.lab.
+**Résultat** : Le serveur SOA répond correctement avec `status: NOERROR` et fournit l'adresse IP 192.168.0.4 pour "www.woodytoys.lab".
 
 **Conclusion** : Le serveur DNS resolver refuse les requêtes de résolution récursive. Le problème se situe dans sa configuration.
 
