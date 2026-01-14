@@ -2,7 +2,7 @@
 
 **Auteur(s)** : Noah Rogier  
 **Date** : 26 novembre 2025  
-**Usage des IAG** : guider la méthodologie de troubleshooting
+**Usage des IAG** : j'ai demandé à l'ia quand mes commandes ne passais pas pour trouver le problème
 
 ## 1. Bug Report
 
