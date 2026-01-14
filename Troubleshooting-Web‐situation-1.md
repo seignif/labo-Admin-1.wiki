@@ -4,7 +4,7 @@
 
 **Date :** Janvier 2026  
 **Cours :** Administration Réseau  
-**Usage des IAG :** guider la méthodologie de troubleshooting
+**Usage des IAG :** j'ai demandé à l'ia quand mes commandes ne passaient pas pour trouver le problème
 
 ---
 
