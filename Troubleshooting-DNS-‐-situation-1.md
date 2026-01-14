@@ -2,7 +2,7 @@
 
 **Auteur(s)** : Noah Rogier  
 **Date** : 26 novembre 2025  
-
+**Usage des IAG** : guider la méthodologie de troubleshooting
 
 ## 1. Bug Report
 
